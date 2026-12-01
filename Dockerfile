@@ -23,11 +23,12 @@ ENV PYTHONDONTWRITEBYTECODE=1
 # Set the working directory inside the container
 WORKDIR /app
 
-# Debian security fix the pinned base digest does not carry yet. Remove this
-# step once Dependabot bumps the digest to a rebuild that includes it.
-#   zlib1g: CVE-2026-85091, fixed in 1:1.3.dfsg+really1.3.1-1+deb13u1
+# Debian security fixes the pinned base digest does not carry yet. Remove a
+# package once Dependabot bumps the digest to a rebuild that includes its fix.
+#   zlib1g:   CVE-2026-85091,  fixed in 1:1.3.dfsg+really1.3.1-1+deb13u1
+#   libzstd1: CVE-2026-124851, fixed in 1.5.7+dfsg-1+deb13u1
 RUN apt-get update \
- && apt-get install -y --no-install-recommends --only-upgrade zlib1g \
+ && apt-get install -y --no-install-recommends --only-upgrade zlib1g libzstd1 \
  && rm -rf /var/lib/apt/lists/*
  
 # Non-root user with a fixed UID/GID 1000, matching runAsUser/fsGroup in the
