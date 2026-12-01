@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.11](https://github.com/devopsgroupeu/StateCraft/compare/v0.6.10...v0.6.11) (2026-12-01)
+
+### 🏗️ Build System
+
+* **deps:** bump the pip group with 4 updates ([#50](https://github.com/devopsgroupeu/StateCraft/issues/50)) ([fdd9954](https://github.com/devopsgroupeu/StateCraft/commit/fdd9954f8f0769a90e42da249557b9fbc7160926))
+
 ## [0.6.10](https://github.com/devopsgroupeu/StateCraft/compare/v0.6.9...v0.6.10) (2026-12-01)
 
 ### 🐛 Bug Fixes
