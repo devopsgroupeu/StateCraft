@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.10](https://github.com/devopsgroupeu/StateCraft/compare/v0.6.9...v0.6.10) (2026-12-01)
+
+### 🐛 Bug Fixes
+
+* **image:** upgrade libzstd1 for CVE-2026-124851 ([#51](https://github.com/devopsgroupeu/StateCraft/issues/51)) ([45482f6](https://github.com/devopsgroupeu/StateCraft/commit/45482f6c61ffd62cbf230497a2b7dc25cb0134cb))
+
 ## [0.6.9](https://github.com/devopsgroupeu/StateCraft/compare/v0.6.8...v0.6.9) (2026-11-23)
 
 ### 🏗️ Build System
