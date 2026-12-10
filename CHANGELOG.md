@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.6.12](https://github.com/devopsgroupeu/StateCraft/compare/v0.6.11...v0.6.12) (2026-12-10)
+
+### 🏗️ Build System
+
+* **deps:** bump python from `65a65fc` to `41ffdbb` ([#57](https://github.com/devopsgroupeu/StateCraft/issues/57)) ([632cc44](https://github.com/devopsgroupeu/StateCraft/commit/632cc444813e96ed43651d99a5363cb6a07677cf))
+
 ## [0.6.11](https://github.com/devopsgroupeu/StateCraft/compare/v0.6.10...v0.6.11) (2026-12-01)
 
 ### 🏗️ Build System
